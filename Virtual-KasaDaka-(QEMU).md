@@ -1,5 +1,3 @@
-#How to get started with a virtual KasaDaka
-
 As the real KasaDaka runs on a Raspberry Pi, which has a ARM processor, we will need to emulate one. To do this we use QEMU. In the provided zip file, the image, kernel and a shell script is included to run the emulator in a *nix OS. The performance of the VM is comparable to a Raspberry Pi 1.
 
 First, you have to [install qemu](https://en.wikibooks.org/wiki/QEMU/Installing_QEMU), and [download the KasaDaka image files]().
