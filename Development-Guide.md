@@ -1,4 +1,3 @@
-#KasaDaka Development Guide
 ##Changing the python code
 Flask has an useful built-in development mode. It automatically refreshes the server when a change in the code is detected. Change debug to True in config.py, to enable debugging reports, whenever your application crashes. 
 For more information: http://flask.pocoo.org/docs/0.10/quickstart/  
