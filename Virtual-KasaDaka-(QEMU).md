@@ -4,7 +4,7 @@ As the real KasaDaka runs on a Raspberry Pi, which has a ARM processor, we will 
 
 First, you have to [install qemu](https://en.wikibooks.org/wiki/QEMU/Installing_QEMU).
 
-To start QEMU in *nix, just run `./start` in a terminal. For Windows, use the line in the start file in a command prompt, replacing `qemu-system-arm` with `qemu-system-arm.exe`. Your virtual Raspberry Pi will now boot.
+To start QEMU in *nix, just run `./start` in a terminal. For Windows, use the line in the start file in a command prompt, replacing `qemu-system-arm` with `qemu-system-arm.exe`. Your virtual Raspberry Pi will now boot. You can either use the GUI, or use ssh to connect to the VM. Username: `pi` Password: `kasadaka`.
 
 To access the services pre-installed on this image, some ports are 'forwarded' to your host computer.
 
@@ -48,8 +48,8 @@ audio to the GSM dongle.
 This cycle repeats until the call is terminated.
 
 ###Coding your own service
-In order to implement your own service, at least the code generating the VoiceXML pages has to be changed, as well as the data in the triple store (Cliopatria).  
-The templates used are explained in the Development Guide. Use the Cliopatria web-interface to remove the sample triples, and upload your own.
+In order to implement your own service, at least the code generating the VoiceXML pages has to be changed, as well as the data in the triple store (Cliopatria). 
+The templates used are explained in the Development Guide. Use the Cliopatria web-interface to remove the sample triples, and upload your own. (user/pass: `kasadaka`)
 
 Some tips:
 * Fork the KasaDaka repo, and checkout your own fork in `/home/pi/KasaDaka`. This way you can quickly test your changes by just pulling them to the VM.
