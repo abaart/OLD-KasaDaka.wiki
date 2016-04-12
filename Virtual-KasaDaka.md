@@ -1,8 +1,6 @@
-As the real KasaDaka runs on a Raspberry Pi, which has a ARM processor, we will need to emulate one. To do this we use QEMU. In the provided zip file, the image, kernel and a shell script is included to run the emulator in a *nix OS. The performance of the VM is comparable to a Raspberry Pi 1.
+There is a VirtualBox image of a Debian install with the KasaDaka installed and configured available for download.
 
-First, you have to [install qemu](https://en.wikibooks.org/wiki/QEMU/Installing_QEMU), and [download the KasaDaka image files]().
-
-To start QEMU in *nix, just run `./start` in a terminal. For Windows, use the line in the start file in a command prompt, replacing `qemu-system-arm` with `qemu-system-arm.exe`. Your virtual Raspberry Pi will now boot. You can either use the GUI, or use ssh to connect to the VM. Username: `pi` Password: `kasadaka`.
+You can [download](link) the image, and import it in to VirtualBox. Use the pre-installed software Linphone, to call the locally hosted KasaDaka at: `kasadaka@127.0.0.1`. 
 
 To access the services pre-installed on this image, some ports are 'forwarded' to your host computer.
 
@@ -14,8 +12,9 @@ Cliopatria|3020|3021
 SIP (UDP)|5060|3060
 Flask Development mode|5000|3050
 
-Use a SIP client (LinPhone) on your host OS to call the KasaDaka: `kasadaka@127.0.0.1:3060`.
+It is also possible to use a SIP client (LinPhone) on your host OS to call the KasaDaka: `kasadaka@127.0.0.1:3060`. 
 Note: when the keypad does not work, check `Send DTMFs as SIP info`.
+Note2: when on the VU wireless network, some port forwarding may not work (usually SIP does not work well). If this is the case, resort to using the SIP client installed in the image itself.
 
 ##Developing your own voice service
 ###Inner workings
