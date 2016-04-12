@@ -2,6 +2,8 @@ There is a VirtualBox image of a Debian install with the KasaDaka installed and 
 
 You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) the image, and import it in to VirtualBox. Use the pre-installed software Linphone, to call the locally hosted KasaDaka at: `kasadaka@127.0.0.1`. 
 
+Username and password: `kasadaka`
+
 To access the services pre-installed on this image, some ports are 'forwarded' to your host computer.
 
 Service|Source port (virtual)|Host port
@@ -49,6 +51,6 @@ In order to implement your own service, at least the code generating the VoiceXM
 The templates used are explained in the Development Guide. Use the Cliopatria web-interface to remove the sample triples, and upload your own. (user/pass: `kasadaka`)
 
 Some tips:
-* Fork the KasaDaka repo, and checkout your own fork in `/home/pi/KasaDaka`. This way you can quickly test your changes by just pulling them to the VM.
+* Fork the KasaDaka repo, and checkout your own fork in `/home/kasadaka/KasaDaka`. This way you can quickly test your changes by just pulling them to the VM.
 * Use the Flask development mode. It will automatically reload the web server when it detects a change in the Python files.
 * You can also use a SQL database instead of Cliopatria, or use PHP instead of Python, etc.
