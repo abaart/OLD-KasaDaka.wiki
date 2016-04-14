@@ -15,17 +15,24 @@ Contains methods for accessing and updating the triple store through SPARQL quer
 ##Templates  
 *audiofiles.html*  
 Template for checking the status of necessary audio files.
+
 *language.vxml*  
 Template to give the user a choice of language to use. Plays back the language choices in the respective language. When a choice is made, the user is sent to language.vxml, with the language as a parameter (HTTP GET).
+
 *main.vxml*  
 Gives a menu from menu.vxml, but with a welcome message played back first.
+
 *menu.vxml*  
 Gives the user a menu of choices. When a choice is made, the user is sent to the corresponding URL.
+
 *message.vxml*  
 Plays back a message, and forwards the user to the provided URL.
+
 *placeProductOffer.vxml*  
 Asks the user to enter the necessary fields to place a product offer. When everything is filled, it redirects the user to the same URL, but with the inputs as parameters (HTTP GET).
+
 *result.vxml*  
 Plays back a matrix of results, then forwards the user. 
+
 *vxmlLayout.vxml*  
 The basic VXML layout, used in all other templates.
