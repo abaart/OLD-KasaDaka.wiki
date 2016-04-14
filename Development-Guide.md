@@ -1,4 +1,4 @@
-##Changing the python code
+###Changing the python code
 Flask has an useful built-in development mode. It automatically refreshes the server when a change in the code is detected. Change debug to True in config.py, to enable debugging reports, whenever your application crashes. 
 For more information: http://flask.pocoo.org/docs/0.10/quickstart/  
 ###Debugging VXML files
@@ -16,7 +16,7 @@ Example of an useful error:
 After you are done, close the asterisk CLI and restart the service again.  
 Tip: when developing, use detaching from a byobu/tmux/screen session to keep the cli open, even when not connected to the RPi!  
 Tip: an online XML validator can also be useful to find errors!  
-##Using Text to Speech to generate audio files
+###Using Text to Speech to generate audio files
 When you quickly want to generate some audio files, and do not want to spend a lot of time in Audacity, you can use a TTS engine. A free, lightweight and open-source engine has been installed in the installation guide. This program is called flite. It produces wav files in the correct format for VXI, so they can be used without further work. 
 Example to generate an audio file:
 flite -t "Hello World!" -o helloworld.wav
