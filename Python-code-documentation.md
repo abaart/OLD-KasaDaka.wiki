@@ -1,18 +1,23 @@
-When you are planning on customizing the example to suit your use-case, some basic knowledge of Flask is recommended. Please read the Flask documentation: http://flask.pocoo.org/docs/0.10/quickstart/
+When you are planning on customizing the example to suit your use-case, some basic knowledge of Flask is recommended. **Please read the Flask documentation: (http://flask.pocoo.org/docs/0.10/quickstart/)**
 
+##Python
 There are 3 python files used:
-__init__.py
-config.py
-sparqlInterface.py
+* \__init\__.py
+* config.py
+* sparqlInterface.py
 
-__init__.py
-This is the main file, which contains the different possible vxml/html files that can be requested. 
-For the functions of requesting offers of a product and posting an offer, the user input is sent back to the function through HTTP GET. This is an easy way of sending information, and also makes it easier to debug, by accessing the VXML files through a browser.
-config.py
-Contains some configuration variables, and also handles the language support.
-sparqlInterface.py
+*\__init\__.py*  
+This is the main file, which contains the different possible vxml/html files that can be requested.   
+Each .vxml file is referenced to a corresponding method. This method performs some code, after which a template is rendered, which generates the output .vxml file.  
+In many cases, it is necessary to send information about a choice of the user with a new .vxml request. For this, we add this information in the HTTP header (using GET).
+
+*config.py*  
+Contains some configuration variables, and also handles the language class, used for multiple language support.
+
+*sparqlInterface.py*  
 Contains methods for accessing and updating the triple store through SPARQL queries.
-Templates
+
+##Templates  
 audiofiles.html
 Template for checking the status of necessary audio files.
 language.vxml
