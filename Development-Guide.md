@@ -23,8 +23,9 @@ flite -t "Hello World!" -o helloworld.wav
 
 This will save in the current directory.
 NOTE: the speech is not very spectacular, but sufficient in English. Other languages are not recommended.
-Audio files availability page
-When developing a new use case, it is essential to have voicelabels for all possible spoken subjects in your application. These voicelabels also have to reference an existing wave sound file. Also, all the audio files used in the interface (asking questions, etc) have to exist.
+
+###Audio files availability page
+When developing a new use case, it is essential to have voicelabels for all possible spoken subjects in your application. These voicelabels also have to reference an existing wave sound file. Also, all the audio files used in the interface (asking questions, etc) have to exist.  
 To assist you in this, there is a page that scans all your python files and templates, and scans the triple store for audio files, and checks whether these files are accessible. Subjects in the triple store without a voicelabel are also shown.  
 The page can be accessed at:  
 http://IP_ADDRESS/FlaskKasadaka/audioreferences.html
