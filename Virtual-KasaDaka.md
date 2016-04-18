@@ -4,14 +4,14 @@ You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) 
 
 Username and password: `kasadaka`
 
-To access the services pre-installed on this image, some ports are 'forwarded' to your host computer.
+To access the services pre-installed on this image on your host, some ports are 'forwarded' to your host computer.
 
 Service|Source port (virtual)|Host port
 -------|---------------------|---------
 SSH|22|3022
 HTTP|80|3080
 Cliopatria|3020|3021
-SIP (UDP)|5060|3060
+SIP (see note 2)|5060|3060
 Flask Development mode|5000|3050
 
 It is also possible to use a SIP client (LinPhone) on your host OS to call the KasaDaka: `kasadaka@127.0.0.1:3060`. 
