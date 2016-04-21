@@ -9,7 +9,7 @@ This is caused by the VoiceXML interpreter. To fix it, restart it: `sudo /etc/in
 
 
 How do I record voice?  
-We are finding out!
+[We are finding out!](https://wiki.i6net.org/doku.php/vxi_examples:record)
 
 
 Mail your questions to both of these addresses (to prevent answering the same question twice):  
