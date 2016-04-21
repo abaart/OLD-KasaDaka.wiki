@@ -55,5 +55,6 @@ An easy way to get started, is to fork this GitHub Repository. Then you can just
 
 Some (other) tips:
 * Fork the KasaDaka repo, and checkout your own fork in `/home/kasadaka/KasaDaka`. This way you can quickly test your changes by just pulling them to the VM.
+* Access the generated VXML files in your browser at: `127.0.0.1/FlaskKasadaka/main.vxml`
 * Use the Flask development mode. It will automatically reload the web server when it detects a change in the Python files.
 * You can also use a SQL database instead of Cliopatria, or use PHP instead of Python, etc.
