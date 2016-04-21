@@ -5,8 +5,8 @@ You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) 
 Username and password for the image: `kasadaka`
 
 The image comes with the radiomarché use-case pre installed. However, for experimenting, a more simple use-case is the fertilizer use-case. To install this, run the following commands:  
-`cd KasaDaka
-git checkout https://github.com/biktorrr/KasaDaka.git`
+`cd KasaDaka`  
+`git checkout https://github.com/biktorrr/KasaDaka.git`
 
 To access the services pre-installed on this image on your host, some ports are 'forwarded' to your host computer.
 
