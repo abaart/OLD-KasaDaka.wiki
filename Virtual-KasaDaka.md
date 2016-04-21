@@ -4,12 +4,6 @@ You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) 
 
 Username and password for the image: `kasadaka`
 
-####Radiomarche vs. Fertilizer use-case
-The image comes with the radiomarché use-case pre installed. However, for experimenting, a more simple use-case is the fertilizer use-case. To install this, run the following commands:  
-`rm -R KasaDaka`  
-`git checkout https://github.com/biktorrr/KasaDaka.git`  
-`sudo reboot now`
-
 To access the services pre-installed on this image on your host, some ports are 'forwarded' to your host computer.
 
 Service|Source port (virtual)|Host port
@@ -23,6 +17,12 @@ Flask Development mode|5000|3050
 It is also possible to use a SIP client (LinPhone) on your host OS to call the KasaDaka: `kasadaka@127.0.0.1:3060`. 
 Note: when the keypad does not work, check `Send DTMFs as SIP info`.
 Note2: when on the VU wireless network, some port forwarding may not work (usually SIP does not work well). If this is the case, resort to using the SIP client installed in the image itself.
+
+####Radiomarche vs. Fertilizer use-case
+The image comes with the radiomarché use-case pre installed. However, for experimenting, a more simple use-case is the fertilizer use-case. To install this, run the following commands:  
+`rm -R KasaDaka`  
+`git checkout https://github.com/biktorrr/KasaDaka.git`  
+`sudo reboot now`
 
 ##Developing your own voice service
 ###Inner workings
