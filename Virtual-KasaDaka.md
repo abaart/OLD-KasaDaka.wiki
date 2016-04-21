@@ -1,6 +1,6 @@
 There is a VirtualBox image of a Debian install with the KasaDaka installed and configured available for download.
 
-You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) the image, and import it in to VirtualBox. Use the pre-installed software Linphone, to call the locally hosted KasaDaka at: `kasadaka@127.0.0.1`. 
+You can [download](https://abaart.stackstorage.com/index.php/s/jRPOU3qSgdw5aoc) the image, and import it in to [VirtualBox](https://www.virtualbox.org/wiki/Downloads). Use the pre-installed software Linphone, to call the locally hosted KasaDaka at: `kasadaka@127.0.0.1`. 
 
 Username and password: `kasadaka`
 
