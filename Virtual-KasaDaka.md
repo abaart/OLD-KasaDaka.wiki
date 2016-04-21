@@ -51,7 +51,8 @@ In order to implement your own service, at least the code generating the VoiceXM
 The templates used are explained in the Development Guide. Use the Cliopatria web-interface to remove the sample triples, and upload your own. (user/pass: `kasadaka`)
 
 ####Recommendations for creating your own service
-An easy way to get started, is to fork this GitHub Repository. Then you can just `git checkout` your own fork, and work from there. [An easy guide on using Git.](http://rogerdudler.github.io/git-guide/)
+An easy way to get started, is to fork this GitHub Repository. Then you can just `git checkout` your own fork, and work from there. [An easy guide on using Git.](http://rogerdudler.github.io/git-guide/) You can then choose to either edit your files in the VM, or `checkout` the repository on your own computer, and `commit`,`push` your changes; Then `pull`ing them on the VM.
+
 Some tips:
 * Fork the KasaDaka repo, and checkout your own fork in `/home/kasadaka/KasaDaka`. This way you can quickly test your changes by just pulling them to the VM.
 * Use the Flask development mode. It will automatically reload the web server when it detects a change in the Python files.
