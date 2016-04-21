@@ -1,5 +1,5 @@
-My wave files are silent!  
-Wav encoding stuff
+My wave files are silent!/Sound problems...  
+Asterisk and VXI are very picky about wav files. The following settings (as produced by the flite TTS program) work: Sample rate 8KHz, 16 bit, mono, Codec: PCM 16 LE (s16l)
 
 When copy pasting the links in vxml files, it does not work.  
 Replace `&amp;` with &
