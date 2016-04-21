@@ -9,7 +9,7 @@ To get some logs:
 2. start asterisk manually with a CLI: asterisk -cvvv
 3. tell openvxi to give more info: vxml debug interpreter
 
-Now, call your service with your phone until the error occurs. There is a symlink to the log file already made for you. This is accessible at: http://IP_ADDRESS/log.txt. Scroll all the way to the bottom and go up until you see errors. Everything the interpreter does is posted, so don’t worry about skipping a lot of lines!
+Now, call your service with your phone until the error occurs. There is a symlink to the log file already made for you. This is accessible at: `http://IP_ADDRESS/log.txt`. Scroll all the way to the bottom and go up until you see errors. Everything the interpreter does is posted, so don’t worry about skipping a lot of lines!
 Example of an useful error:  
 `Jan 18 17:24:57.64|1985049680|0|8010|DEV|Parse error in file "http://127.0.0.1/FlaskKasadaka/placeProductOffer.vxml?lang=en", line 485, column 16 - either the 'src' attribute or inlined content may be provided, not both`
 
@@ -17,11 +17,11 @@ After you are done, close the asterisk CLI and restart the service again.
 Tip: when developing, use detaching from a byobu/tmux/screen session to keep the cli open, even when not connected to the RPi!  
 Tip: an online XML validator can also be useful to find errors!  
 ###Using Text to Speech to generate audio files
-When you quickly want to generate some audio files, and do not want to spend a lot of time in Audacity, you can use a TTS engine. A free, lightweight and open-source engine has been installed in the installation guide. This program is called flite. It produces wav files in the correct format for VXI, so they can be used without further work. 
-Example to generate an audio file:
-flite -t "Hello World!" -o helloworld.wav
+When you quickly want to generate some audio files, and do not want to spend a lot of time in Audacity, you can use a TTS engine. A free, lightweight and open-source engine has been installed in the installation guide. This program is called flite. It produces wav files in the correct format for VXI, so they can be used without further work.  
+Example to generate an audio file:  
+`flite -t "Hello World!" -o helloworld.wav`
 
-This will save in the current directory.
+This will save in the current directory.  
 NOTE: the speech is not very spectacular, but sufficient in English. Other languages are not recommended.
 
 ###Audio files availability page
