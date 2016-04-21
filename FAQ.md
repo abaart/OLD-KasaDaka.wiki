@@ -4,6 +4,10 @@ Asterisk and VXI are very picky about wav files. The following settings (as prod
 When copy pasting the links in vxml files in my browser, it does not work.  
 Replace `&amp;` with `&`.
 
+After some testing, calls don't get picked up anymore.  
+This is caused by the VoiceXML interpreter. To fix it, restart it: `sudo /etc/init.d/openvxi restart` and `sudo /etc/init.d/asterisk restart`.
+
+
 How do I record voice?  
 We are finding out!
 
