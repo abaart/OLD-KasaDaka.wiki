@@ -1,1 +1,1 @@
-Here are some small guides on getting started. Start with creating a Virtual KasaDaka.
+Here are some small guides on getting started. Start with creating a [Virtual KasaDaka](https://github.com/abaart/KasaDaka/wiki/Virtual-KasaDaka).
