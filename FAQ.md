@@ -12,5 +12,5 @@ How do I record voice?
 We are finding out!
 
 
-Mail your questions to:  
+Mail your questions to both of these addresses (to prevent answering the same question twice):  
 franditt@gmail.com AND abaart@gmail.com
