@@ -1,0 +1,1 @@
+If you want to use Linphone on the RPi, port 5060 is already in use. Set it to another port (5061) and try again.
