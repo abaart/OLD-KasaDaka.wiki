@@ -1,8 +1,8 @@
 ### What happens when I call XXX@127.0.0.1
 ### How do I get my VXML file working on (Virtual) Kasadaka (hello world)
 XXX is the name of the extension you call. This is found in /etc/asterisk/extensions.conf as 
-exten => XXX,1,Answer
-exten => XXX,n,Vxml(http://127.0.0.1/yourfile.vxml
+> exten => XXX,1,Answer
+> exten => XXX,n,Vxml(http://127.0.0.1/yourfile.vxml)
 
 To call your own VXML. Put that file somewhere in kasadaka and change the location above.  Restart Asterisk to make it so. 
  
