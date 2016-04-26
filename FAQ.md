@@ -1,5 +1,4 @@
-### What happens when I call XXX@127.0.0.1
-### How do I get my VXML file working on (Virtual) Kasadaka (hello world)
+### What happens when I call XXX@127.0.0.1 OR How do I get my VXML file working on (Virtual) Kasadaka ?
 XXX is the name of the extension you call. This is found in /etc/asterisk/extensions.conf as 
 > exten => XXX,1,Answer
 
