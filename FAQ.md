@@ -19,6 +19,8 @@ Replace `&amp;` with `&`.
 ### After some testing, calls don't get picked up anymore.  
 This is caused by the VoiceXML interpreter. To fix it, restart it: `sudo /etc/init.d/openvxi restart` and `sudo /etc/init.d/asterisk restart`.
 
+### My dongle does not work  
+Make sure that usb-modeswitch is installed!
 
 ### How do I record voice?  
 [We are finding out!](https://wiki.i6net.org/doku.php/vxi_examples:record)
