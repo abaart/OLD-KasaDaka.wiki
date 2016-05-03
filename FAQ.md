@@ -27,6 +27,12 @@ Make sure to remove the PIN from your SIM card!
 
 ### How do I record voice?  
 [We are finding out!](https://wiki.i6net.org/doku.php/vxi_examples:record)
+When the pre-recording message keeps looping, make sure to use the [latest changes](https://github.com/abaart/KasaDaka/blob/ddac1cc3f7a6e1be41a20f05989a50739822f924/etc/asterisk/vxml.conf) in the vxml.conf file! Then also, make sure you MANUALLY RELOAD the vxml config:
+`sudo /etc/init.d/asterisk stop`
+`sudo asterisk -r`
+`vxml reload`
+exit asterisk
+`sudo /etc/init.d/asterisk start`
 
 
 Mail your questions to both of these addresses (to prevent answering the same question twice):  
